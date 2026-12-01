@@ -8,8 +8,8 @@
 
 html {
   font-family: var(--font-sans);
-  background-color: var(--bg-canvas);
-  color: var(--text-primary);
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -17,23 +17,21 @@ html {
 
 body {
   min-height: 100vh;
-  background-color: var(--bg-canvas);
-  background-image:
-    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
-  background-size: 48px 48px;
-  color: var(--text-primary);
-  line-height: 1.6;
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  line-height: 1.65;
   overflow-x: hidden;
-  transition: background-color 200ms ease-out, color 200ms ease-out;
+  transition: background-color 220ms ease-out, color 220ms ease-out;
 }
 
 h1,
 h2,
 h3,
 h4 {
-  line-height: 1.2;
-  letter-spacing: -0.025em;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
   text-wrap: balance;
 }
 
@@ -56,10 +54,21 @@ button {
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent-cyan);
-  outline-offset: 2px;
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+::selection {
+  background-color: var(--accent);
+  color: var(--ink-inverse);
 }
 
 section[id] {
-  scroll-margin-top: calc(var(--header-height) + 24px);
+  scroll-margin-top: 32px;
+}
+
+@media (max-width: 960px) {
+  section[id] {
+    scroll-margin-top: 64px;
+  }
 }

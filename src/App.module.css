@@ -1,9 +1,30 @@
-.appShell {
+.splitShell {
+  max-width: 1380px;
+  margin: 0 auto;
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
+  align-items: flex-start;
 }
 
-.mainContent {
+.editorialColumn {
   flex: 1;
+  min-width: 0;
+  padding: 48px 64px 96px;
+}
+
+@media (max-width: 1140px) {
+  .editorialColumn {
+    padding: 40px 36px 80px;
+  }
+}
+
+@media (max-width: 960px) {
+  .splitShell {
+    flex-direction: column;
+  }
+
+  .editorialColumn {
+    width: 100%;
+    padding: 36px 20px 64px;
+  }
 }

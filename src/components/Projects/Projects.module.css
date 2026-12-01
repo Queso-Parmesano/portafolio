@@ -1,525 +1,357 @@
 .section {
-  padding: 64px 0;
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-.labSection {
-  padding: 56px 0;
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-.container {
-  max-width: var(--container-max);
-  margin: 0 auto;
-  padding: 0 20px;
+  padding-bottom: 72px;
+  margin-bottom: 64px;
+  border-bottom: 1px solid var(--rule-strong);
 }
 
 .sectionHeader {
-  max-width: 68ch;
-  margin-bottom: 36px;
+  margin-bottom: 44px;
+  max-width: 66ch;
 }
 
-.sectionIndex {
+.sectionTag {
   display: inline-block;
   font-family: var(--font-mono);
-  font-size: 0.76rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  color: var(--accent-emerald);
-  margin-bottom: 8px;
-}
-
-.sectionIndexAmber {
-  display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  color: var(--accent-amber);
-  margin-bottom: 8px;
-}
-
-.sectionTitle {
-  font-size: clamp(1.6rem, 3vw, 2.15rem);
-  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--accent);
   margin-bottom: 10px;
+}
+
+.sectionHeading {
+  font-size: clamp(1.9rem, 3.2vw, 2.55rem);
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.sectionHeading em {
+  font-style: italic;
 }
 
 .sectionLead {
   font-size: 0.96rem;
-  color: var(--text-secondary);
+  color: var(--ink-secondary);
 }
 
-.projectsStack {
+.chaptersList {
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  gap: 56px;
 }
 
-/* Ficha de proyecto principal (sin cards anidadas pesadas, divisiones limpias) */
-.projectSheet {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-card);
-  overflow: hidden;
+.chapter {
+  padding-top: 28px;
+  border-top: 1px solid var(--rule-hairline);
 }
 
-.sheetTopBar {
-  padding: 14px 24px;
-  background-color: var(--bg-elevated);
-  border-bottom: 1px solid var(--border-subtle);
+.chapter:first-child {
+  padding-top: 0;
+  border-top: none;
+}
+
+.chapterMeta {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  gap: 14px;
+  margin-bottom: 10px;
 }
 
-.codeGroup {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-}
-
-.projectCode {
+.chapterNum {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
-  font-size: 0.76rem;
-  font-weight: 600;
-  color: var(--text-muted);
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: var(--accent);
 }
 
-.statusBadge {
+.chapterStatus {
   font-family: var(--font-mono);
-  font-size: 0.73rem;
-  font-weight: 600;
-  padding: 3px 10px;
-  border-radius: var(--radius-pill);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
 }
 
-.badgeEmerald {
-  background-color: var(--accent-emerald-soft);
-  border: 1px solid var(--accent-emerald-border);
-  color: var(--accent-emerald);
-}
-
-.badgeCyan {
-  background-color: var(--accent-cyan-soft);
-  border: 1px solid var(--accent-cyan-border);
-  color: var(--accent-cyan);
-}
-
-.badgeAmber {
-  font-family: var(--font-mono);
-  font-size: 0.73rem;
-  font-weight: 600;
-  padding: 3px 10px;
-  border-radius: var(--radius-pill);
-  background-color: var(--accent-amber-soft);
-  border: 1px solid var(--accent-amber-border);
-  color: var(--accent-amber);
-}
-
-.tabSwitch {
-  display: inline-flex;
-  padding: 3px;
-  border-radius: var(--radius-sm);
-  background-color: var(--bg-canvas);
-  border: 1px solid var(--border-subtle);
-  gap: 4px;
-}
-
-.tabBtn {
-  min-height: 34px;
-  padding: 0 12px;
-  border-radius: var(--radius-xs);
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--text-secondary);
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  transition: background-color 150ms ease-out, color 150ms ease-out;
-}
-
-.tabBtn:hover {
-  color: var(--text-primary);
-}
-
-.tabActive {
-  background-color: var(--bg-subtle);
-  color: var(--text-primary);
-}
-
-.sheetBody {
-  padding: 28px 24px 0;
-}
-
-.headerBlock {
-  margin-bottom: 24px;
-}
-
-.projectTitle {
-  font-size: clamp(1.3rem, 2.4vw, 1.65rem);
-  font-weight: 700;
+.chapterTitle {
+  font-size: clamp(1.5rem, 2.4vw, 1.95rem);
+  font-weight: 500;
   margin-bottom: 6px;
 }
 
-.projectSubtitle {
-  font-size: 0.95rem;
-  color: var(--text-secondary);
+.chapterSubtitle {
+  font-size: 0.96rem;
+  color: var(--ink-secondary);
+  margin-bottom: 24px;
 }
 
-.caseGrid {
+/* Métricas editoriales en línea con filetes de 1px */
+.metricsRow {
   display: grid;
-  grid-template-columns: 1fr 1.05fr;
-  gap: 28px;
-  padding-bottom: 24px;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--rule-hairline);
+  border-bottom: 1px solid var(--rule-hairline);
+  margin-bottom: 28px;
 }
 
-.narrativeCol {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
+.metricCell {
+  padding: 16px 18px 16px 0;
+  border-right: 1px solid var(--rule-hairline);
+  padding-left: 18px;
 }
 
-.blockLabel {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  color: var(--text-muted);
-  margin-bottom: 8px;
+.metricCell:first-child {
+  padding-left: 0;
 }
 
-.blockText {
-  font-size: 0.92rem;
-  color: var(--text-secondary);
-  line-height: 1.6;
-}
-
-.highlightList {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.highlightItem {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  font-size: 0.9rem;
-  color: var(--text-primary);
-  line-height: 1.5;
-}
-
-.checkIcon {
-  color: var(--accent-emerald);
-  flex-shrink: 0;
-  margin-top: 3px;
-}
-
-.amberIcon {
-  color: var(--accent-amber);
-  flex-shrink: 0;
-  margin-top: 3px;
-}
-
-/* Vista Arquitectura / Pipeline */
-.pipelineWrapper {
-  padding-bottom: 24px;
-}
-
-.pipelineGrid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-sm);
-  overflow: hidden;
-}
-
-.pipelineStep {
-  padding: 18px 16px;
-  background-color: var(--bg-elevated);
-  border-right: 1px solid var(--border-subtle);
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.pipelineStep:last-child {
+.metricCell:last-child {
   border-right: none;
 }
 
-.stepNum {
-  font-family: var(--font-mono);
+.metricValue {
+  font-family: var(--font-serif);
   font-variant-numeric: tabular-nums;
-  font-size: 0.7rem;
-  color: var(--accent-cyan);
-  font-weight: 600;
+  font-size: 1.55rem;
+  font-weight: 500;
+  color: var(--ink-primary);
+  line-height: 1.15;
+  margin-bottom: 3px;
 }
 
-.stepName {
-  font-size: 0.9rem;
-  color: var(--text-primary);
+.metricDetail {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+}
+
+.twoColProse {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  margin-bottom: 26px;
+}
+
+.subLabel {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--ink-muted);
+  margin-bottom: 8px;
+}
+
+.prose {
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+  line-height: 1.65;
+}
+
+.proseWide {
+  font-size: 0.95rem;
+  color: var(--ink-secondary);
+  max-width: 68ch;
+  margin-bottom: 24px;
+}
+
+.pointsBlock {
+  margin-bottom: 24px;
+}
+
+.dashList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.dashList li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 0.92rem;
+  color: var(--ink-primary);
+  line-height: 1.55;
+}
+
+.dashList li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+.actionRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule-hairline);
+}
+
+.archToggle {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--accent);
+  padding: 6px 0;
+  min-height: 36px;
+  transition: opacity 150ms ease-out;
+}
+
+.archToggle:hover {
+  opacity: 0.75;
+}
+
+.stackInline {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+/* Desplegable técnico editorial */
+.archDrawer {
+  margin-top: 20px;
+  padding: 24px 0 8px 20px;
+  border-left: 2px solid var(--accent);
+  background-color: var(--bg-tint);
+  padding-right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.stepsLedger {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.stepRow {
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule-hairline);
+}
+
+.stepRow:last-child {
+  border-bottom: none;
+}
+
+.stepIndex {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.76rem;
+  color: var(--accent);
+  padding-top: 2px;
+}
+
+.stepHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.stepHeader strong {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ink-primary);
 }
 
 .stepTech {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
-  color: var(--accent-emerald);
+  font-size: 0.72rem;
+  color: var(--ink-muted);
 }
 
-.stepDetail {
-  font-size: 0.82rem;
-  color: var(--text-secondary);
-  line-height: 1.45;
-  margin-top: 4px;
+.stepDesc {
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
+  line-height: 1.5;
 }
 
-.archSpecsBlock {
-  margin-top: 22px;
-}
-
-.archSpecsGrid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-sm);
-  overflow: hidden;
-}
-
-.archSpecRow {
-  padding: 14px 16px;
-  background-color: var(--bg-canvas);
-  border-right: 1px solid var(--border-subtle);
-  border-bottom: 1px solid var(--border-subtle);
+.specsTable {
   display: flex;
   flex-direction: column;
-  gap: 4px;
 }
 
-.archSpecRow:nth-child(2n) {
-  border-right: none;
+.specRow {
+  display: grid;
+  grid-template-columns: 185px 1fr;
+  gap: 16px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule-hairline);
 }
 
-.archSpecRow:nth-last-child(-n + 2) {
+.specRow:last-child {
   border-bottom: none;
 }
 
-.archSpecLayer {
-  font-family: var(--font-mono);
-  font-size: 0.73rem;
-  font-weight: 600;
-  color: var(--text-primary);
-}
-
-.archSpecDetail {
-  font-size: 0.84rem;
-  color: var(--text-secondary);
-  line-height: 1.45;
-}
-
-/* Franja de métricas tabulares */
-.metricsStrip {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  border-top: 1px solid var(--border-subtle);
-  margin: 0 -24px;
-}
-
-.metricItem {
-  padding: 16px 24px;
-  border-right: 1px solid var(--border-subtle);
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.metricItem:last-child {
-  border-right: none;
-}
-
-.metricVal {
-  font-family: var(--font-mono);
-  font-variant-numeric: tabular-nums;
-  font-size: 1.2rem;
-  font-weight: 600;
-  color: var(--text-primary);
-}
-
-.metricDesc {
-  font-size: 0.8rem;
-  color: var(--text-muted);
-}
-
-.sheetFooter {
-  padding: 14px 24px;
-  background-color: var(--bg-elevated);
-  border-top: 1px solid var(--border-subtle);
-}
-
-.stackRow {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.techChip {
+.specLayer {
   font-family: var(--font-mono);
   font-size: 0.74rem;
-  padding: 4px 10px;
-  border-radius: var(--radius-xs);
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  color: var(--text-secondary);
+  font-weight: 500;
+  color: var(--ink-primary);
 }
 
-/* FleteManía WIP */
-.wipCard {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
+.specDetail {
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
+  line-height: 1.5;
 }
 
-.wipTop {
-  padding: 14px 24px;
-  background-color: var(--bg-elevated);
-  border-bottom: 1px solid var(--border-subtle);
+.wipEntry {
+  display: flex;
+  flex-direction: column;
 }
 
-.coAuthorTag {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.78rem;
-  color: var(--text-secondary);
-}
-
-.wipGrid {
-  padding: 26px 24px;
-  display: grid;
-  grid-template-columns: 0.95fr 1.05fr;
-  gap: 28px;
-}
-
-.wipTitle {
-  font-size: 1.35rem;
-  font-weight: 700;
-  margin-bottom: 10px;
-}
-
-.wipFooter {
-  padding: 14px 24px;
-  border-top: 1px solid var(--border-subtle);
-  background-color: var(--bg-elevated);
+.wipStackRow {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 12px;
+  align-items: baseline;
+  gap: 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule-hairline);
 }
 
-.wipStackLabel {
+.metaSmall {
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  font-weight: 600;
-  color: var(--text-muted);
-  letter-spacing: 0.05em;
+  font-weight: 500;
+  color: var(--ink-primary);
 }
 
-@media (max-width: 860px) {
-  .caseGrid,
-  .wipGrid {
-    grid-template-columns: 1fr;
-    gap: 22px;
-  }
-
-  .pipelineGrid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .pipelineStep:nth-child(2) {
-    border-right: none;
-  }
-
-  .pipelineStep:nth-child(1),
-  .pipelineStep:nth-child(2) {
-    border-bottom: 1px solid var(--border-subtle);
-  }
-
-  .archSpecsGrid {
+@media (max-width: 720px) {
+  .metricsRow {
     grid-template-columns: 1fr;
   }
 
-  .archSpecRow {
+  .metricCell {
+    padding: 12px 0;
     border-right: none;
-    border-bottom: 1px solid var(--border-subtle);
-  }
-
-  .archSpecRow:last-child {
-    border-bottom: none;
-  }
-}
-
-@media (max-width: 600px) {
-  .sheetTopBar {
-    padding: 14px 16px;
-  }
-
-  .tabSwitch {
-    width: 100%;
-  }
-
-  .tabBtn {
-    flex: 1;
-    justify-content: center;
-    min-height: 40px;
-  }
-
-  .sheetBody {
-    padding: 22px 16px 0;
-  }
-
-  .pipelineGrid {
-    grid-template-columns: 1fr;
-  }
-
-  .pipelineStep {
-    border-right: none;
-    border-bottom: 1px solid var(--border-subtle);
-  }
-
-  .pipelineStep:last-child {
-    border-bottom: none;
-  }
-
-  .metricsStrip {
-    grid-template-columns: 1fr;
-    margin: 0 -16px;
-  }
-
-  .metricItem {
-    padding: 14px 16px;
-    border-right: none;
-    border-bottom: 1px solid var(--border-subtle);
-    flex-direction: row;
+    border-bottom: 1px solid var(--rule-hairline);
+    display: flex;
     align-items: baseline;
     justify-content: space-between;
+    gap: 12px;
   }
 
-  .metricItem:last-child {
+  .metricCell:last-child {
     border-bottom: none;
   }
 
-  .sheetFooter,
-  .wipTop,
-  .wipGrid,
-  .wipFooter {
-    padding-left: 16px;
-    padding-right: 16px;
+  .twoColProse {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .specRow {
+    grid-template-columns: 1fr;
+    gap: 4px;
   }
 }

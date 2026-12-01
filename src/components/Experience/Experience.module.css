@@ -1,177 +1,133 @@
 .section {
-  padding: 64px 0;
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-.container {
-  max-width: var(--container-max);
-  margin: 0 auto;
-  padding: 0 20px;
+  padding-bottom: 24px;
 }
 
 .sectionHeader {
-  margin-bottom: 36px;
+  margin-bottom: 40px;
 }
 
-.sectionIndex {
+.sectionTag {
   display: inline-block;
   font-family: var(--font-mono);
-  font-size: 0.76rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  color: var(--accent-emerald);
-  margin-bottom: 8px;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 10px;
 }
 
-.sectionTitle {
-  font-size: clamp(1.6rem, 3vw, 2.15rem);
-  font-weight: 700;
+.sectionHeading {
+  font-size: clamp(1.9rem, 3.2vw, 2.55rem);
+  font-weight: 500;
 }
 
-.twoCol {
-  display: grid;
-  grid-template-columns: 1.2fr 0.85fr;
-  gap: 40px;
-  align-items: start;
+.sectionHeading em {
+  font-style: italic;
 }
 
-.colHeading {
-  display: flex;
-  align-items: center;
-  gap: 8px;
+.group {
+  margin-bottom: 48px;
+}
+
+.group:last-child {
+  margin-bottom: 0;
+}
+
+.groupLabel {
   font-family: var(--font-mono);
-  font-size: 0.76rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  color: var(--text-muted);
-  margin-bottom: 20px;
+  font-size: 0.72rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
   padding-bottom: 10px;
-  border-bottom: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--rule-strong);
 }
 
-.headingIcon {
-  color: var(--accent-cyan);
-}
-
-.timeline {
+.rows {
   display: flex;
   flex-direction: column;
-  gap: 28px;
 }
 
-.timelineItem {
-  padding-left: 18px;
-  border-left: 2px solid var(--border-default);
+.row {
+  display: grid;
+  grid-template-columns: 205px 1fr;
+  gap: 24px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--rule-hairline);
 }
 
 .period {
-  display: inline-block;
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
   font-size: 0.76rem;
-  color: var(--accent-cyan);
-  margin-bottom: 4px;
+  color: var(--ink-muted);
+  padding-top: 3px;
 }
 
 .roleTitle {
-  font-size: 1.05rem;
-  font-weight: 700;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--ink-primary);
   margin-bottom: 2px;
 }
 
 .company {
-  font-size: 0.9rem;
-  font-weight: 500;
-  color: var(--text-muted);
+  font-size: 0.88rem;
+  color: var(--accent);
   margin-bottom: 10px;
 }
 
-.bulletList {
-  padding-left: 18px;
+.bullets {
+  list-style: none;
   display: flex;
   flex-direction: column;
   gap: 6px;
-  font-size: 0.88rem;
-  color: var(--text-secondary);
 }
 
-.rightCol {
+.bullets li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 0.89rem;
+  color: var(--ink-secondary);
+  line-height: 1.55;
+}
+
+.bullets li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--ink-muted);
+}
+
+.skillsLedger {
   display: flex;
   flex-direction: column;
-  gap: 32px;
 }
 
-.eduList {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.eduCard {
-  padding: 16px 18px;
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-}
-
-.eduDegree {
-  font-size: 0.98rem;
-  font-weight: 700;
-  margin-bottom: 2px;
-}
-
-.eduInst {
-  font-size: 0.86rem;
-  color: var(--text-secondary);
-}
-
-.skillsStack {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
+.skillRow {
+  display: grid;
+  grid-template-columns: 205px 1fr;
+  gap: 24px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--rule-hairline);
 }
 
 .skillCat {
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: var(--text-secondary);
-  margin-bottom: 8px;
-}
-
-.skillTags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-}
-
-.skillTag {
   font-family: var(--font-mono);
-  font-size: 0.75rem;
-  padding: 5px 10px;
-  border-radius: var(--radius-xs);
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-default);
-  color: var(--text-primary);
+  font-size: 0.76rem;
+  color: var(--ink-primary);
 }
 
-.langNote {
-  margin-top: 18px;
-  padding: 12px 14px;
-  border-radius: var(--radius-sm);
-  background-color: var(--bg-elevated);
-  border: 1px solid var(--border-subtle);
-  font-size: 0.83rem;
-  color: var(--text-secondary);
+.skillList {
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
 }
 
-.langNote span {
-  font-weight: 600;
-  color: var(--text-primary);
-}
-
-@media (max-width: 860px) {
-  .twoCol {
+@media (max-width: 720px) {
+  .row,
+  .skillRow {
     grid-template-columns: 1fr;
-    gap: 36px;
+    gap: 6px;
   }
 }
