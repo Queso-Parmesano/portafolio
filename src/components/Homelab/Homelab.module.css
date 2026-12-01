@@ -1,0 +1,219 @@
+.section {
+  padding: 64px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.sectionHeader {
+  max-width: 68ch;
+  margin-bottom: 36px;
+}
+
+.sectionIndex {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--accent-cyan);
+  margin-bottom: 8px;
+}
+
+.sectionTitle {
+  font-size: clamp(1.6rem, 3vw, 2.15rem);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.sectionLead {
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+}
+
+/* Grilla 2x2 estilo bastidor de rack con bordes precisos */
+.rackBoard {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 32px;
+}
+
+.rackUnit {
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.rackUnit:nth-child(2n) {
+  border-right: none;
+}
+
+.rackUnit:nth-last-child(-n + 2) {
+  border-bottom: none;
+}
+
+.unitTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.unitTag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--accent-emerald);
+  letter-spacing: 0.05em;
+}
+
+.unitIcon {
+  color: var(--text-muted);
+}
+
+.unitTitle {
+  font-size: 1.12rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.unitDesc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  flex: 1;
+}
+
+.unitChips {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.miniChip {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 3px 9px;
+  border-radius: var(--radius-xs);
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+}
+
+/* Bloque Ingeniería asistida por IA */
+.methodBox {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.methodHeader {
+  padding: 24px;
+  border-bottom: 1px solid var(--border-subtle);
+  background-color: var(--bg-elevated);
+}
+
+.methodBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--accent-cyan);
+  margin-bottom: 8px;
+}
+
+.methodTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.methodSub {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  max-width: 72ch;
+}
+
+.pillarsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.pillarCell {
+  padding: 22px 24px;
+  border-right: 1px solid var(--border-subtle);
+}
+
+.pillarCell:last-child {
+  border-right: none;
+}
+
+.pillarCode {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.pillarTitle {
+  font-size: 0.98rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.pillarText {
+  font-size: 0.87rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 820px) {
+  .rackBoard {
+    grid-template-columns: 1fr;
+  }
+
+  .rackUnit {
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .rackUnit:last-child {
+    border-bottom: none;
+  }
+
+  .pillarsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .pillarCell {
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .pillarCell:last-child {
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .rackUnit,
+  .methodHeader,
+  .pillarCell {
+    padding: 20px 16px;
+  }
+}

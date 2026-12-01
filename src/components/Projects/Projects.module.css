@@ -1,0 +1,525 @@
+.section {
+  padding: 64px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.labSection {
+  padding: 56px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.sectionHeader {
+  max-width: 68ch;
+  margin-bottom: 36px;
+}
+
+.sectionIndex {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--accent-emerald);
+  margin-bottom: 8px;
+}
+
+.sectionIndexAmber {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--accent-amber);
+  margin-bottom: 8px;
+}
+
+.sectionTitle {
+  font-size: clamp(1.6rem, 3vw, 2.15rem);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.sectionLead {
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+}
+
+.projectsStack {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Ficha de proyecto principal (sin cards anidadas pesadas, divisiones limpias) */
+.projectSheet {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.sheetTopBar {
+  padding: 14px 24px;
+  background-color: var(--bg-elevated);
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.codeGroup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.projectCode {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.statusBadge {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+}
+
+.badgeEmerald {
+  background-color: var(--accent-emerald-soft);
+  border: 1px solid var(--accent-emerald-border);
+  color: var(--accent-emerald);
+}
+
+.badgeCyan {
+  background-color: var(--accent-cyan-soft);
+  border: 1px solid var(--accent-cyan-border);
+  color: var(--accent-cyan);
+}
+
+.badgeAmber {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background-color: var(--accent-amber-soft);
+  border: 1px solid var(--accent-amber-border);
+  color: var(--accent-amber);
+}
+
+.tabSwitch {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+  gap: 4px;
+}
+
+.tabBtn {
+  min-height: 34px;
+  padding: 0 12px;
+  border-radius: var(--radius-xs);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background-color 150ms ease-out, color 150ms ease-out;
+}
+
+.tabBtn:hover {
+  color: var(--text-primary);
+}
+
+.tabActive {
+  background-color: var(--bg-subtle);
+  color: var(--text-primary);
+}
+
+.sheetBody {
+  padding: 28px 24px 0;
+}
+
+.headerBlock {
+  margin-bottom: 24px;
+}
+
+.projectTitle {
+  font-size: clamp(1.3rem, 2.4vw, 1.65rem);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.projectSubtitle {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.caseGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 28px;
+  padding-bottom: 24px;
+}
+
+.narrativeCol {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.blockLabel {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.blockText {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.highlightList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.highlightItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+.checkIcon {
+  color: var(--accent-emerald);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.amberIcon {
+  color: var(--accent-amber);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+/* Vista Arquitectura / Pipeline */
+.pipelineWrapper {
+  padding-bottom: 24px;
+}
+
+.pipelineGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.pipelineStep {
+  padding: 18px 16px;
+  background-color: var(--bg-elevated);
+  border-right: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pipelineStep:last-child {
+  border-right: none;
+}
+
+.stepNum {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.7rem;
+  color: var(--accent-cyan);
+  font-weight: 600;
+}
+
+.stepName {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+.stepTech {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--accent-emerald);
+}
+
+.stepDetail {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+  margin-top: 4px;
+}
+
+.archSpecsBlock {
+  margin-top: 22px;
+}
+
+.archSpecsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.archSpecRow {
+  padding: 14px 16px;
+  background-color: var(--bg-canvas);
+  border-right: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.archSpecRow:nth-child(2n) {
+  border-right: none;
+}
+
+.archSpecRow:nth-last-child(-n + 2) {
+  border-bottom: none;
+}
+
+.archSpecLayer {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.archSpecDetail {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+/* Franja de métricas tabulares */
+.metricsStrip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--border-subtle);
+  margin: 0 -24px;
+}
+
+.metricItem {
+  padding: 16px 24px;
+  border-right: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.metricItem:last-child {
+  border-right: none;
+}
+
+.metricVal {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.metricDesc {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.sheetFooter {
+  padding: 14px 24px;
+  background-color: var(--bg-elevated);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.stackRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.techChip {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  padding: 4px 10px;
+  border-radius: var(--radius-xs);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+}
+
+/* FleteManía WIP */
+.wipCard {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.wipTop {
+  padding: 14px 24px;
+  background-color: var(--bg-elevated);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.coAuthorTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.wipGrid {
+  padding: 26px 24px;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 28px;
+}
+
+.wipTitle {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.wipFooter {
+  padding: 14px 24px;
+  border-top: 1px solid var(--border-subtle);
+  background-color: var(--bg-elevated);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.wipStackLabel {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 860px) {
+  .caseGrid,
+  .wipGrid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .pipelineGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pipelineStep:nth-child(2) {
+    border-right: none;
+  }
+
+  .pipelineStep:nth-child(1),
+  .pipelineStep:nth-child(2) {
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .archSpecsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .archSpecRow {
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .archSpecRow:last-child {
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .sheetTopBar {
+    padding: 14px 16px;
+  }
+
+  .tabSwitch {
+    width: 100%;
+  }
+
+  .tabBtn {
+    flex: 1;
+    justify-content: center;
+    min-height: 40px;
+  }
+
+  .sheetBody {
+    padding: 22px 16px 0;
+  }
+
+  .pipelineGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .pipelineStep {
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .pipelineStep:last-child {
+    border-bottom: none;
+  }
+
+  .metricsStrip {
+    grid-template-columns: 1fr;
+    margin: 0 -16px;
+  }
+
+  .metricItem {
+    padding: 14px 16px;
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+
+  .metricItem:last-child {
+    border-bottom: none;
+  }
+
+  .sheetFooter,
+  .wipTop,
+  .wipGrid,
+  .wipFooter {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}

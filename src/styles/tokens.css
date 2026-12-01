@@ -1,0 +1,85 @@
+:root,
+[data-theme='dark'] {
+  /* Superficies: Grafito técnico profundo (cero violetas genéricos) */
+  --bg-canvas: #0b0d10;
+  --bg-surface: #11151b;
+  --bg-elevated: #171c24;
+  --bg-subtle: #1d242e;
+  --bg-header-blur: rgba(11, 13, 16, 0.82);
+
+  /* Bordes tipo plano de ingeniería (hairlines) */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-default: rgba(255, 255, 255, 0.14);
+  --border-strong: rgba(255, 255, 255, 0.24);
+
+  /* Tipografía: Hueso cálido sobre grafito para lectura descansada */
+  --text-primary: #f2f4f7;
+  --text-secondary: #9ca6b5;
+  --text-muted: #687385;
+  --text-inverse: #0b0d10;
+
+  /* Acentos multidimensionales con significado semántico */
+  --accent-emerald: #10b981;
+  --accent-emerald-soft: rgba(16, 185, 129, 0.12);
+  --accent-emerald-border: rgba(16, 185, 129, 0.32);
+
+  --accent-amber: #f59e0b;
+  --accent-amber-soft: rgba(245, 158, 11, 0.12);
+  --accent-amber-border: rgba(245, 158, 11, 0.32);
+
+  --accent-cyan: #38bdf8;
+  --accent-cyan-soft: rgba(56, 189, 248, 0.12);
+  --accent-cyan-border: rgba(56, 189, 248, 0.3);
+
+  /* Sombras sutiles */
+  --shadow-card: 0 12px 32px -12px rgba(0, 0, 0, 0.55);
+  --grid-line: rgba(255, 255, 255, 0.025);
+}
+
+[data-theme='light'] {
+  /* Papel técnico cálido estilo ficha editorial / blueprint claro */
+  --bg-canvas: #f5f4f0;
+  --bg-surface: #ffffff;
+  --bg-elevated: #eeede8;
+  --bg-subtle: #e5e3dc;
+  --bg-header-blur: rgba(245, 244, 240, 0.86);
+
+  --border-subtle: rgba(15, 20, 28, 0.09);
+  --border-default: rgba(15, 20, 28, 0.15);
+  --border-strong: rgba(15, 20, 28, 0.28);
+
+  --text-primary: #12151a;
+  --text-secondary: #464f5d;
+  --text-muted: #6a7382;
+  --text-inverse: #f5f4f0;
+
+  --accent-emerald: #059669;
+  --accent-emerald-soft: rgba(5, 150, 105, 0.1);
+  --accent-emerald-border: rgba(5, 150, 105, 0.28);
+
+  --accent-amber: #d97706;
+  --accent-amber-soft: rgba(217, 119, 6, 0.1);
+  --accent-amber-border: rgba(217, 119, 6, 0.28);
+
+  --accent-cyan: #0284c7;
+  --accent-cyan-soft: rgba(2, 132, 199, 0.1);
+  --accent-cyan-border: rgba(2, 132, 199, 0.26);
+
+  --shadow-card: 0 10px 28px -14px rgba(15, 20, 28, 0.12);
+  --grid-line: rgba(15, 20, 28, 0.035);
+}
+
+:root {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  --container-max: 1120px;
+  --header-height: 64px;
+
+  /* Radios concéntricos */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+}
