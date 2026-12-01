@@ -9,13 +9,13 @@ const sectionIds = ['produccion', 'planificacion', 'homelab', 'trayectoria'];
 
 export default function App() {
   const [theme, setTheme] = useState(() => {
-    return localStorage.getItem('pc_editorial_theme') || 'light';
+    return localStorage.getItem('pc_editorial_theme_v2') || 'dark';
   });
   const [activeSection, setActiveSection] = useState('produccion');
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('pc_editorial_theme', theme);
+    localStorage.setItem('pc_editorial_theme_v2', theme);
   }, [theme]);
 
   useEffect(() => {

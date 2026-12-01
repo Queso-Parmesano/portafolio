@@ -58,41 +58,46 @@ function ProjectChapter({ project, indexLabel }) {
         <span className={styles.stackInline}>{project.stack.join(' · ')}</span>
       </div>
 
-      {showArch && (
-        <div className={styles.archDrawer}>
-          <div className={styles.archGroup}>
-            <h4 className={styles.subLabel}>Flujo operativo paso a paso</h4>
-            <ol className={styles.stepsLedger}>
-              {project.pipelineSteps.map((step) => (
-                <li key={step.step} className={styles.stepRow}>
-                  <span className={styles.stepIndex}>{step.step}</span>
-                  <div className={styles.stepContent}>
-                    <div className={styles.stepHeader}>
-                      <strong>{step.name}</strong>
-                      <span className={styles.stepTech}>{step.tech}</span>
-                    </div>
-                    <p className={styles.stepDesc}>{step.detail}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
-          </div>
-
-          {project.architectureSpecs && (
+      <div
+        className={`${styles.archCollapse} ${showArch ? styles.archOpen : ''}`}
+        aria-hidden={!showArch}
+      >
+        <div className={styles.archCollapseInner}>
+          <div className={styles.archDrawer}>
             <div className={styles.archGroup}>
-              <h4 className={styles.subLabel}>Especificaciones por capa</h4>
-              <dl className={styles.specsTable}>
-                {project.architectureSpecs.map((spec) => (
-                  <div key={spec.layer} className={styles.specRow}>
-                    <dt className={styles.specLayer}>{spec.layer}</dt>
-                    <dd className={styles.specDetail}>{spec.detail}</dd>
-                  </div>
+              <h4 className={styles.subLabel}>Flujo operativo paso a paso</h4>
+              <ol className={styles.stepsLedger}>
+                {project.pipelineSteps.map((step) => (
+                  <li key={step.step} className={styles.stepRow}>
+                    <span className={styles.stepIndex}>{step.step}</span>
+                    <div className={styles.stepContent}>
+                      <div className={styles.stepHeader}>
+                        <strong>{step.name}</strong>
+                        <span className={styles.stepTech}>{step.tech}</span>
+                      </div>
+                      <p className={styles.stepDesc}>{step.detail}</p>
+                    </div>
+                  </li>
                 ))}
-              </dl>
+              </ol>
             </div>
-          )}
+
+            {project.architectureSpecs && (
+              <div className={styles.archGroup}>
+                <h4 className={styles.subLabel}>Especificaciones por capa</h4>
+                <dl className={styles.specsTable}>
+                  {project.architectureSpecs.map((spec) => (
+                    <div key={spec.layer} className={styles.specRow}>
+                      <dt className={styles.specLayer}>{spec.layer}</dt>
+                      <dd className={styles.specDetail}>{spec.detail}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            )}
+          </div>
         </div>
-      )}
+      </div>
     </article>
   );
 }

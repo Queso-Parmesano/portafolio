@@ -210,13 +210,33 @@
   color: var(--ink-muted);
 }
 
-/* Desplegable técnico editorial */
+/* Desplegable técnico editorial con animación suave (CSS Grid 0fr -> 1fr) */
+.archCollapse {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition:
+    grid-template-rows 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 220ms ease-out,
+    transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.archOpen {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.archCollapseInner {
+  overflow: hidden;
+}
+
 .archDrawer {
   margin-top: 20px;
-  padding: 24px 0 8px 20px;
+  padding: 24px 20px 12px 20px;
   border-left: 2px solid var(--accent);
   background-color: var(--bg-tint);
-  padding-right: 20px;
   display: flex;
   flex-direction: column;
   gap: 28px;

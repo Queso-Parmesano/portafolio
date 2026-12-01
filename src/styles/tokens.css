@@ -1,38 +1,38 @@
 :root,
-[data-theme='light'] {
-  /* Papel editorial cálido + tinta negra profunda + acento terracota */
-  --bg-page: #f6f4ef;
-  --bg-tint: #ece9e1;
-  --bg-hover: #e5e1d7;
+[data-theme='dark'] {
+  /* Pizarra nocturna editorial + tinta fría + acento azul acero (0% Claude) */
+  --bg-page: #0e1116;
+  --bg-tint: #151921;
+  --bg-hover: #1c222d;
 
-  --ink-primary: #141413;
-  --ink-secondary: #494844;
-  --ink-muted: #78766f;
-  --ink-inverse: #f6f4ef;
+  --ink-primary: #e8eaef;
+  --ink-secondary: #a1a8b5;
+  --ink-muted: #6e7787;
+  --ink-inverse: #0e1116;
 
-  --rule-hairline: rgba(20, 20, 19, 0.14);
-  --rule-strong: #141413;
+  --rule-hairline: rgba(232, 234, 239, 0.13);
+  --rule-strong: #d4d8e1;
 
-  --accent: #b83b14;
-  --accent-soft: rgba(184, 59, 20, 0.08);
+  --accent: #6c9eeb;
+  --accent-soft: rgba(108, 158, 235, 0.12);
 }
 
-[data-theme='dark'] {
-  /* Tinta carbón editorial (alternativa opcional, sin neones) */
-  --bg-page: #131312;
-  --bg-tint: #1b1b19;
-  --bg-hover: #242421;
+[data-theme='light'] {
+  /* Papel piedra suave (menos brillo, lectura descansada) + azul acero profundo */
+  --bg-page: #e3e1db;
+  --bg-tint: #d8d5cd;
+  --bg-hover: #cecac0;
 
-  --ink-primary: #f0ede6;
-  --ink-secondary: #aba89f;
-  --ink-muted: #78756e;
-  --ink-inverse: #131312;
+  --ink-primary: #17191e;
+  --ink-secondary: #434752;
+  --ink-muted: #676c78;
+  --ink-inverse: #e3e1db;
 
-  --rule-hairline: rgba(240, 237, 230, 0.14);
-  --rule-strong: #f0ede6;
+  --rule-hairline: rgba(23, 25, 30, 0.15);
+  --rule-strong: #17191e;
 
-  --accent: #e06a43;
-  --accent-soft: rgba(224, 106, 67, 0.12);
+  --accent: #2456a6;
+  --accent-soft: rgba(36, 86, 166, 0.1);
 }
 
 :root {

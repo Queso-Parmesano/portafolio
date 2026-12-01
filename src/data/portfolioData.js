@@ -21,9 +21,9 @@ export const profileData = {
 
 export const productionProjects = [
   {
-    id: 'andrea',
+    id: 'auditia',
     code: 'PROD-01',
-    title: 'ANDREA — Auditoría Forense de Expedientes PDF',
+    title: 'AuditIA — Auditoría Forense de Expedientes PDF',
     subtitle: 'Plataforma web y motor multimodal local para facturación médica de alta complejidad',
     status: 'En Producción',
     accent: 'emerald',
