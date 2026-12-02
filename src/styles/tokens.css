@@ -15,6 +15,9 @@
 
   --accent: #6c9eeb;
   --accent-soft: rgba(108, 158, 235, 0.12);
+
+  --scrollbar-thumb: #263d61;
+  --scrollbar-thumb-hover: #3a5d91;
 }
 
 [data-theme='light'] {
@@ -33,6 +36,9 @@
 
   --accent: #2456a6;
   --accent-soft: rgba(36, 86, 166, 0.1);
+
+  --scrollbar-thumb: #8b9bb3;
+  --scrollbar-thumb-hover: #5e7496;
 }
 
 :root {

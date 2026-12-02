@@ -1,15 +1,16 @@
 import { experienceData, educationData, skillsMatrix } from '../../data/portfolioData';
+import SectionHeader from '../SectionHeader/SectionHeader';
 import styles from './Experience.module.css';
 
 export default function Experience() {
   return (
     <section id="trayectoria" className={styles.section}>
-      <header className={styles.sectionHeader}>
-        <span className={styles.sectionTag}>04 / TRAYECTORIA & FORMACIÓN</span>
-        <h2 className={styles.sectionHeading}>
-          Experiencia laboral, <em>estudios</em> y stack
-        </h2>
-      </header>
+      <SectionHeader
+        number="04"
+        kicker="Trayectoria & stack"
+        title="Experiencia laboral,"
+        emphasis="estudios y herramientas"
+      />
 
       <div className={styles.group}>
         <h3 className={styles.groupLabel}>Experiencia</h3>

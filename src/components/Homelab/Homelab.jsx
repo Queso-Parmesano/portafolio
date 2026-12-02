@@ -1,16 +1,17 @@
 import { homelabData, methodologyData } from '../../data/portfolioData';
+import SectionHeader from '../SectionHeader/SectionHeader';
 import styles from './Homelab.module.css';
 
 export default function Homelab() {
   return (
     <section id="homelab" className={styles.section}>
-      <header className={styles.sectionHeader}>
-        <span className={styles.sectionTag}>03 / INFRAESTRUCTURA FÍSICA & IA</span>
-        <h2 className={styles.sectionHeading}>
-          Homelab propio y <em>modelos locales</em>
-        </h2>
-        <p className={styles.sectionLead}>{homelabData.lead}</p>
-      </header>
+      <SectionHeader
+        number="03"
+        kicker="Homelab & IA"
+        title="Infraestructura propia y"
+        emphasis="modelos locales"
+        lead={homelabData.lead}
+      />
 
       <div className={styles.ledger}>
         {homelabData.nodes.map((node, index) => (

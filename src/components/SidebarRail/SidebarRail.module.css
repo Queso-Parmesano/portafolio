@@ -4,19 +4,21 @@
   height: 100vh;
   width: var(--rail-width);
   flex-shrink: 0;
-  padding: 40px 36px 32px;
+  padding: clamp(20px, 3vh, 34px) 32px clamp(18px, 2.5vh, 26px);
   border-right: 1px solid var(--rule-hairline);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 28px;
+  gap: clamp(14px, 2vh, 22px);
   overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) transparent;
 }
 
 .railTop {
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: clamp(14px, 2vh, 22px);
 }
 
 .masthead {
@@ -24,7 +26,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding-bottom: 14px;
+  padding-bottom: 10px;
   border-bottom: 1px solid var(--rule-hairline);
 }
 
@@ -51,11 +53,11 @@
 .identity {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 8px;
 }
 
 .name {
-  font-size: clamp(2.3rem, 3.2vw, 2.85rem);
+  font-size: clamp(2.05rem, 2.8vw, 2.6rem);
   font-weight: 500;
   letter-spacing: -0.03em;
   color: var(--ink-primary);
@@ -63,8 +65,8 @@
 
 .tagline {
   font-family: var(--font-serif);
-  font-size: 1.15rem;
-  line-height: 1.38;
+  font-size: 1.06rem;
+  line-height: 1.35;
   color: var(--ink-primary);
 }
 
@@ -74,8 +76,8 @@
 }
 
 .bio {
-  font-size: 0.89rem;
-  line-height: 1.6;
+  font-size: 0.85rem;
+  line-height: 1.55;
   color: var(--ink-secondary);
 }
 
@@ -83,17 +85,20 @@
   display: flex;
   flex-direction: column;
   gap: 2px;
-  padding-top: 8px;
+  padding-top: 4px;
 }
 
 .indexLink {
-  min-height: 36px;
+  min-height: 32px;
+  padding: 4px 8px;
+  margin-left: -8px;
   display: flex;
   align-items: center;
   gap: 10px;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   color: var(--ink-muted);
-  transition: color 150ms ease-out;
+  border-radius: 4px;
+  transition: color 150ms ease-out, background-color 150ms ease-out;
 }
 
 .indexNum {
@@ -103,7 +108,7 @@
 }
 
 .indexLine {
-  width: 16px;
+  width: 14px;
   height: 1px;
   background-color: var(--rule-hairline);
   transition: width 200ms ease-out, background-color 200ms ease-out;
@@ -114,30 +119,32 @@
 }
 
 .indexLink:hover .indexLine {
-  width: 28px;
+  width: 24px;
   background-color: var(--ink-primary);
 }
 
 .indexActive {
   color: var(--ink-primary);
   font-weight: 500;
+  background-color: var(--accent-soft);
 }
 
 .indexActive .indexNum {
   color: var(--accent);
+  font-weight: 600;
 }
 
 .indexActive .indexLine {
-  width: 34px;
+  width: 28px;
   background-color: var(--accent);
 }
 
 .railBottom {
-  padding-top: 20px;
+  padding-top: 14px;
   border-top: 1px solid var(--rule-hairline);
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 10px;
 }
 
 .focusRow {

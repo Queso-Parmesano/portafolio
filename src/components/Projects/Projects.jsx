@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { productionProjects, labProjects } from '../../data/portfolioData';
+import SectionHeader from '../SectionHeader/SectionHeader';
 import styles from './Projects.module.css';
 
 function ProjectChapter({ project, indexLabel }) {
@@ -106,15 +107,13 @@ export default function Projects() {
   return (
     <>
       <section id="produccion" className={styles.section}>
-        <header className={styles.sectionHeader}>
-          <span className={styles.sectionTag}>01 / SISTEMAS EN PRODUCCIÓN</span>
-          <h2 className={styles.sectionHeading}>
-            Trabajo real <em>funcionando</em> en producción
-          </h2>
-          <p className={styles.sectionLead}>
-            Dos sistemas construidos para resolver cuellos de botella concretos: auditoría de miles de facturas médicas y gestión integral de tienda y taller.
-          </p>
-        </header>
+        <SectionHeader
+          number="01"
+          kicker="Sistemas en producción"
+          title="Trabajo real"
+          emphasis="funcionando en producción"
+          lead="Dos sistemas construidos para resolver cuellos de botella concretos: auditoría de miles de facturas médicas y gestión integral de tienda y taller."
+        />
 
         <div className={styles.chaptersList}>
           {productionProjects.map((project, idx) => (
@@ -128,12 +127,12 @@ export default function Projects() {
       </section>
 
       <section id="planificacion" className={styles.section}>
-        <header className={styles.sectionHeader}>
-          <span className={styles.sectionTag}>02 / EN PLANIFICACIÓN</span>
-          <h2 className={styles.sectionHeading}>
-            Próximo proyecto en <em>definición técnica</em>
-          </h2>
-        </header>
+        <SectionHeader
+          number="02"
+          kicker="En planificación"
+          title="Próximo proyecto en"
+          emphasis="definición técnica"
+        />
 
         {labProjects.map((wip) => (
           <article key={wip.id} className={styles.wipEntry}>
