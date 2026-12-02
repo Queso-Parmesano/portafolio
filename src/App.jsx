@@ -8,6 +8,8 @@ import styles from './App.module.css';
 const sectionIds = ['produccion', 'planificacion', 'homelab', 'trayectoria'];
 
 export default function App() {
+  const hideContact = /^\/portafolio(\/|$)/i.test(window.location.pathname);
+
   const [theme, setTheme] = useState(() => {
     return localStorage.getItem('pc_editorial_theme_v2') || 'dark';
   });
@@ -47,6 +49,7 @@ export default function App() {
         activeSection={activeSection}
         theme={theme}
         onToggleTheme={toggleTheme}
+        hideContact={hideContact}
       />
 
       <main className={styles.editorialColumn}>

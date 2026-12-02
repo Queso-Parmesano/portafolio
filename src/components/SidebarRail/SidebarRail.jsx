@@ -10,7 +10,7 @@ const sections = [
   { id: 'trayectoria', num: '04', label: 'Trayectoria & stack' },
 ];
 
-export default function SidebarRail({ activeSection, theme, onToggleTheme }) {
+export default function SidebarRail({ activeSection, theme, onToggleTheme, hideContact = false }) {
   const [copied, setCopied] = useState(false);
 
   const handleCopyEmail = async () => {
@@ -73,31 +73,33 @@ export default function SidebarRail({ activeSection, theme, onToggleTheme }) {
             <span className={styles.metaVal}>Python · JS · React · SQL · Linux · IA</span>
           </div>
 
-          <div className={styles.contactBlock}>
-            <div className={styles.emailRow}>
+          {!hideContact && (
+            <div className={styles.contactBlock}>
+              <div className={styles.emailRow}>
+                <a
+                  href={`mailto:${profileData.email}`}
+                  className={styles.emailLink}
+                  onClick={() => trackEvent('click_email')}
+                >
+                  {profileData.email}
+                </a>
+                <button
+                  type="button"
+                  onClick={handleCopyEmail}
+                  className={styles.copyAction}
+                >
+                  {copied ? '[copiado]' : '[copiar]'}
+                </button>
+              </div>
               <a
-                href={`mailto:${profileData.email}`}
-                className={styles.emailLink}
-                onClick={() => trackEvent('click_email')}
+                href="tel:+541122458868"
+                className={styles.phoneLink}
+                onClick={() => trackEvent('click_telefono')}
               >
-                {profileData.email}
+                {profileData.phone}
               </a>
-              <button
-                type="button"
-                onClick={handleCopyEmail}
-                className={styles.copyAction}
-              >
-                {copied ? '[copiado]' : '[copiar]'}
-              </button>
             </div>
-            <a
-              href="tel:+541122458868"
-              className={styles.phoneLink}
-              onClick={() => trackEvent('click_telefono')}
-            >
-              {profileData.phone}
-            </a>
-          </div>
+          )}
 
           <p className={styles.copyright}>© {new Date().getFullYear()} {profileData.name}</p>
         </div>
