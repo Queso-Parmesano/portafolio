@@ -124,7 +124,7 @@
 
 .metricDetail {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.9rem;
   color: var(--ink-muted);
 }
 
@@ -137,10 +137,10 @@
 
 .subLabel {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.88rem;
   font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.06em;
   color: var(--ink-muted);
   margin-bottom: 8px;
 }
@@ -196,7 +196,7 @@
 
 .archToggle {
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.96rem;
   font-weight: 500;
   color: var(--accent);
   padding: 6px 0;
@@ -210,7 +210,7 @@
 
 .stackInline {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.9rem;
   color: var(--ink-muted);
 }
 
@@ -267,7 +267,7 @@
 .stepIndex {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
-  font-size: 0.76rem;
+  font-size: 0.95rem;
   color: var(--accent);
   padding-top: 2px;
 }
@@ -282,19 +282,19 @@
 }
 
 .stepHeader strong {
-  font-size: 0.92rem;
+  font-size: 0.96rem;
   font-weight: 600;
   color: var(--ink-primary);
 }
 
 .stepTech {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.9rem;
   color: var(--ink-muted);
 }
 
 .stepDesc {
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   color: var(--ink-secondary);
   line-height: 1.5;
 }
@@ -306,7 +306,7 @@
 
 .specRow {
   display: grid;
-  grid-template-columns: 185px 1fr;
+  grid-template-columns: 225px 1fr;
   gap: 16px;
   padding: 10px 0;
   border-bottom: 1px solid var(--rule-hairline);
@@ -318,13 +318,13 @@
 
 .specLayer {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.92rem;
   font-weight: 500;
   color: var(--ink-primary);
 }
 
 .specDetail {
-  font-size: 0.86rem;
+  font-size: 0.88rem;
   color: var(--ink-secondary);
   line-height: 1.5;
 }
@@ -345,7 +345,7 @@
 
 .metaSmall {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.9rem;
   font-weight: 500;
   color: var(--ink-primary);
 }

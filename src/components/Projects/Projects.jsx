@@ -1,10 +1,21 @@
 import { useState } from 'react';
 import { productionProjects, labProjects } from '../../data/portfolioData';
+import { trackEvent } from '../../services/analytics';
 import SectionHeader from '../SectionHeader/SectionHeader';
 import styles from './Projects.module.css';
 
 function ProjectChapter({ project, indexLabel }) {
   const [showArch, setShowArch] = useState(false);
+
+  const handleToggleArch = () => {
+    setShowArch((prev) => {
+      const next = !prev;
+      if (next) {
+        trackEvent('ver_arquitectura', { project: project.id });
+      }
+      return next;
+    });
+  };
 
   return (
     <article className={styles.chapter}>
@@ -50,7 +61,7 @@ function ProjectChapter({ project, indexLabel }) {
         <button
           type="button"
           className={styles.archToggle}
-          onClick={() => setShowArch((prev) => !prev)}
+          onClick={handleToggleArch}
           aria-expanded={showArch}
         >
           {showArch ? 'Ocultar arquitectura técnica [−]' : 'Ver arquitectura técnica [+]'}

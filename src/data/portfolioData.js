@@ -139,7 +139,7 @@ export const labProjects = [
     id: 'fletemania',
     code: 'PLAN-01',
     title: 'FleteManía — Plataforma Geoespacial de Fletes',
-    coAuthor: 'Proyecto en conjunto con socio',
+    coAuthor: 'Proyecto en conjunto con mi amigo',
     status: 'En Planificación · Diseño de MVP',
     description:
       'Próximo proyecto que estamos gestando para unir de forma simple y centralizada a fleteros y usuarios. Tras armar un primer mockup exploratorio para bajar la idea a tierra y definir las pantallas, estamos estructurando desde cero cómo será el desarrollo formal del MVP: registro de fleteros (vehículo, precio, horarios y zonas) y buscador de traslados de punto A a punto B.',

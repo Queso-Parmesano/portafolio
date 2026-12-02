@@ -34,7 +34,7 @@
 
 .groupLabel {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.9rem;
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -50,7 +50,7 @@
 
 .row {
   display: grid;
-  grid-template-columns: 205px 1fr;
+  grid-template-columns: 245px 1fr;
   gap: 24px;
   padding: 22px 0;
   border-bottom: 1px solid var(--rule-hairline);
@@ -59,9 +59,9 @@
 .period {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
-  font-size: 0.76rem;
+  font-size: 0.95rem;
   color: var(--ink-muted);
-  padding-top: 3px;
+  padding-top: 2px;
 }
 
 .roleTitle {
@@ -107,7 +107,7 @@
 
 .skillRow {
   display: grid;
-  grid-template-columns: 205px 1fr;
+  grid-template-columns: 245px 1fr;
   gap: 24px;
   padding: 14px 0;
   border-bottom: 1px solid var(--rule-hairline);
@@ -115,7 +115,7 @@
 
 .skillCat {
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.95rem;
   color: var(--ink-primary);
 }
 

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { profileData } from '../../data/portfolioData';
+import { trackEvent } from '../../services/analytics';
 import styles from './SidebarRail.module.css';
 
 const sections = [
@@ -13,6 +14,7 @@ export default function SidebarRail({ activeSection, theme, onToggleTheme }) {
   const [copied, setCopied] = useState(false);
 
   const handleCopyEmail = async () => {
+    trackEvent('copiar_email');
     try {
       await navigator.clipboard.writeText(profileData.email);
       setCopied(true);
@@ -73,7 +75,11 @@ export default function SidebarRail({ activeSection, theme, onToggleTheme }) {
 
           <div className={styles.contactBlock}>
             <div className={styles.emailRow}>
-              <a href={`mailto:${profileData.email}`} className={styles.emailLink}>
+              <a
+                href={`mailto:${profileData.email}`}
+                className={styles.emailLink}
+                onClick={() => trackEvent('click_email')}
+              >
                 {profileData.email}
               </a>
               <button
@@ -84,7 +90,11 @@ export default function SidebarRail({ activeSection, theme, onToggleTheme }) {
                 {copied ? '[copiado]' : '[copiar]'}
               </button>
             </div>
-            <a href="tel:+541122458868" className={styles.phoneLink}>
+            <a
+              href="tel:+541122458868"
+              className={styles.phoneLink}
+              onClick={() => trackEvent('click_telefono')}
+            >
               {profileData.phone}
             </a>
           </div>

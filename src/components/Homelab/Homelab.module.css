@@ -57,7 +57,7 @@
 .rowNum {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
-  font-size: 0.75rem;
+  font-size: 0.94rem;
   color: var(--accent);
   padding-top: 2px;
 }
@@ -65,10 +65,10 @@
 .rowTag {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.85rem;
   letter-spacing: 0.06em;
   color: var(--ink-muted);
-  margin-bottom: 4px;
+  margin-bottom: 5px;
 }
 
 .rowTitle {
@@ -86,7 +86,7 @@
 .inlineMeta {
   margin-top: 10px;
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.92rem;
   color: var(--ink-primary);
 }
 
@@ -100,8 +100,8 @@
 .noteEyebrow {
   display: inline-block;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.07em;
+  font-size: 0.88rem;
+  letter-spacing: 0.06em;
   color: var(--accent);
   margin-bottom: 8px;
 }
@@ -127,7 +127,7 @@
   display: inline-block;
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
-  font-size: 0.72rem;
+  font-size: 0.9rem;
   color: var(--ink-muted);
   margin-bottom: 6px;
 }
